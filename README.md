@@ -2,6 +2,9 @@
 
 Unofficial remaster of **North Kerbin Dynamics Renewed-Extended (NKDR-E)** for KSP 1.12.5 and BDArmory Plus: new models and textures for its nuclear weapons, and new explosion effects.
 
+![In game: mushroom cloud with the shock front expanding around it](docs/ingame-explosion.jpg)
+*In-game screenshot, with other visual mods installed.*
+
 > **Beta.** So far only the six nuclear bombs and missiles are remastered. The other NKDR-E parts are unchanged.
 
 ![Remastered weapons (lighter, in front) next to the originals. Blender renders.](docs/models.jpg)
