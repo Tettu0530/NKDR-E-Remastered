@@ -1,0 +1,8 @@
+NKDR-E Remastered - replacement models, textures and fixes for North Kerbin Dynamics Renewed-Extended (NKDR-E).
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Based on:
+  North Kerbin Dynamics (NKD) by harpwner
+  North Kerbin Dynamic Renewed (NKDR) by harpwner, cukkoo
+  NKDR-Extended (NKDR-E) by josue, Brett_Ryland
+Changes: the models and textures in this folder are new. Silhouettes, colliders and node positions come from the originals.
