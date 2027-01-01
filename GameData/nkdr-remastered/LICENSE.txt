@@ -6,3 +6,5 @@ Based on:
   North Kerbin Dynamic Renewed (NKDR) by harpwner, cukkoo
   NKDR-Extended (NKDR-E) by josue, Brett_Ryland
 Changes: the models and textures in this folder are new. Silhouettes, colliders and node positions come from the originals.
+
+The part definitions in standalone/ are adapted from NKDR-E's (CC BY-SA 4.0). Changed: models, explosion effects, and the Tsar Bomba's warhead and burst altitude.

@@ -1,4 +1,4 @@
 NukeFx.dll: MIT License, Copyright (c) 2027 Tettu0530.
 Everything else in this folder: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-The MIRV bus uses the W88 model of NKDR-E (harpwner, cukkoo, josue, Brett_Ryland) from your own NKDR-E install.
+The MIRV bus uses the remastered W88 in nkdr-remastered, based on NKDR-E (harpwner, cukkoo, josue, Brett_Ryland).
 Source code: https://github.com/Tettu0530/NKDR-E-Remastered
