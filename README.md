@@ -32,7 +32,7 @@ Yields are the original mods' values.
 
 ## Photosensitivity warning
 
-Explosions turn the whole screen white and flicker once. Set `flash = 0` in `GameData/nuke-fx/settings.cfg` to turn the white-out off.
+Explosions turn the whole screen white and flicker once. Set `flash = 0` in `GameData/nuke-fx/settings.cfg` to turn the white-out off. The fireball itself stays very bright even then.
 
 ## Requirements
 
@@ -80,4 +80,4 @@ KSP 1.12.5 と BDArmory Plus 用の、**NKDR-E の非公式リマスター**で�
 
 - **必要なもの:** NKDR-E（本体は含みません）、BDArmory Plus、ModuleManager、Harmony 2。Waterfall があると衝撃波で背景がゆがみます。
 - **導入:** `GameData` の中のフォルダを、KSP の `GameData` にコピーします。
-- **注意:** 爆発時に画面全体が白くなり、一度明滅します。`nuke-fx/settings.cfg` の `flash = 0` で、画面全体の白飛びをオフにできます。
+- **注意:** 爆発時に画面全体が白くなり、一度明滅します。`nuke-fx/settings.cfg` の `flash = 0` で、画面全体の白飛びをオフにできますが、火球のまぶしさは残ります。
