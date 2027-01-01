@@ -10,6 +10,9 @@ Unofficial remaster of **North Kerbin Dynamics Renewed-Extended (NKDR-E)** for K
 
 > **Beta.** So far only the six nuclear bombs and missiles are remastered. NKDR-E's other parts are not included yet.
 
+![In game: the six remastered weapons in the editor](docs/ingame-weapons.jpg)
+*The six remastered weapons in the editor. In-game screenshot.*
+
 ![Remastered weapons (lighter, in front) next to the originals. Blender renders.](docs/models.jpg)
 *Blender renders. The remastered version is in front, the original behind it.*
 
